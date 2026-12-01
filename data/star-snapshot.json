@@ -1,0 +1,77 @@
+{
+  "snapshot_at": "2026-12-01T19:30+08:00",
+  "repos": [
+    {
+      "full_name": "langgenius/dify",
+      "stars": 162217,
+      "forks": 25618,
+      "license": "NOASSERTION",
+      "open_issues": 634,
+      "discussions": 4316
+    },
+    {
+      "full_name": "openai/openai-agents-python",
+      "stars": 30969,
+      "forks": 5152,
+      "license": "MIT",
+      "open_issues": 21,
+      "discussions": 0
+    },
+    {
+      "full_name": "nashsu/llm_wiki",
+      "stars": 22017,
+      "forks": 2485,
+      "license": "NOASSERTION",
+      "open_issues": 194,
+      "discussions": 0
+    },
+    {
+      "full_name": "Astro-Han/karpathy-llm-wiki",
+      "stars": 2842,
+      "forks": 326,
+      "license": "MIT",
+      "open_issues": 5,
+      "discussions": 0
+    },
+    {
+      "full_name": "n8n-io/n8n",
+      "stars": 212704,
+      "forks": 61715,
+      "license": "NOASSERTION",
+      "open_issues": 309,
+      "discussions": 0
+    },
+    {
+      "full_name": "open-webui/open-webui",
+      "stars": 159949,
+      "forks": 23202,
+      "license": "NOASSERTION",
+      "open_issues": 210,
+      "discussions": 8986
+    },
+    {
+      "full_name": "infiniflow/ragflow",
+      "stars": 94989,
+      "forks": 11454,
+      "license": "Apache-2.0",
+      "open_issues": 863,
+      "discussions": 629
+    },
+    {
+      "full_name": "OpenHands/OpenHands",
+      "stars": 94674,
+      "forks": 12714,
+      "license": "MIT",
+      "open_issues": 662,
+      "discussions": 0
+    },
+    {
+      "full_name": "mem0ai/mem0",
+      "stars": 69840,
+      "forks": 8324,
+      "license": "Apache-2.0",
+      "open_issues": 560,
+      "discussions": 170
+    }
+  ]
+}
