@@ -62,6 +62,7 @@ docs/
   16-memgpt.md                      虚拟上下文管理
   17-react.md                       推理与行动交错
   18-how-to-build-an-agent.md       400 行最小 agent
+  19-easyeda-pcb-design.md          嘉立创 EDA：CLI 设计流程与自动布线
 ```
 
 ## 第二部分：10 篇一手方法论速览
@@ -78,6 +79,7 @@ docs/
 | 16 | MemGPT | arXiv 2310.08560 | 上下文窗口不是内存上限，是缓存大小 | [16](docs/16-memgpt.md) |
 | 17 | ReAct | arXiv 2210.03629 | 推理与行动交错，才谈得上纠错 | [17](docs/17-react.md) |
 | 18 | How to Build an Agent | Thorsten Ball · 2025-04 | 「LLM + 一个循环 + 足够的 token」，400 行 | [18](docs/18-how-to-build-an-agent.md) |
+| 19 | EasyEDA Pro CLI PCB workflow | EasyEDA 官方 GitHub 示例 | 用结构化 CLI 驱动从原理图到制造文件的流程；关键步骤必须回读、检查并人工核对电气正确性 | [19](docs/19-easyeda-pcb-design.md) |
 
 ### 这 10 篇怎么读
 
